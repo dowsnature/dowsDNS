@@ -1,1 +1,0 @@
-createobject("wscript.shell").run "dowsDNS.cmd",0
