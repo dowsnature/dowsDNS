@@ -96,7 +96,8 @@ if __name__ == '__main__':
     try:
         s.bind((Local_dns_server, Local_dns_port))
     except Exception as e:
-        print "\nBinding failed! Please run as administrator，\n\nAnd check the local IP address and port is correct?\n"
+        print "Binding failed! Please run as administrator"
+        print "nAnd check the local IP address and port is correct?"
         print "==========Error message=========="
         logging.critical(e)
         sys.exit(-1)
